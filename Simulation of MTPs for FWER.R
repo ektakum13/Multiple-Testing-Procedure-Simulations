@@ -94,7 +94,7 @@ for (true_nulls in true_nulls_list) {
   results <- replicate(n_sim, simulate_once(m, alpha, true_nulls))
   FWER <- rowMeans(results)
   cat("True nulls =", true_nulls, 
-      "→ FWER (Holm):", round(FWER["holm"], 4), 
+      "FWER (Holm):", round(FWER["holm"], 4), 
       " | No adjustment:", round(FWER["naive"], 4), "\n")
 }
 
